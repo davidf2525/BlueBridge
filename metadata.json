@@ -1,0 +1,6 @@
+{
+  "name": "BlueBridge Audio Plugin",
+  "description": "Cross-platform Bluetooth A2DP/AVRCP audio receiver plugin source code workbench for Apple, Android, and real host C ABI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
