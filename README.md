@@ -15,5 +15,5 @@ The web workbench is built with TypeScript and React (bundled with Vite) so cont
 - Add sample payloads, latency benchmarks, and troubleshooting steps for pairing/buffer underruns.
 - Open issues or PRs with hardware revisions, firmware versions, and reproducible logs.
 
-## License
-Add your preferred license (for example, MIT or Apache-2.0) before accepting external contributions.
+
+
